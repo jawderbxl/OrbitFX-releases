@@ -1,11 +1,11 @@
 {
-  "version": "0.5.0",
-  "notes": "OrbitFX 0.5.0 for Windows x64\n\n• Beam workspace with four procedural styles, bottom-to-top seamless edges, live scrolling preview and a Roblox Studio export kit.\n• Seven mesh primitives, editable vertices, OBJ geometry, seven animated deformation modifiers and 3D-to-texture flipbook baking.\n• Category filters, saved projects, signed update checks on the home screen and an optional safe startup mode.\n\nFor 0.4 users, run the 0.5.0 installer once to enable in-app updates.\n",
-  "pub_date": "2026-12-17T11:02:04.311Z",
+  "version": "0.5.1",
+  "notes": "OrbitFX 0.5.1 for Windows x64\n\n• Choose Flat, Point or Gradient in Beam → Speed lines → Base → Line ends. Flat and Point have no opacity fade.\n• Turn off Link ends to mix tip styles. Length adjusts the taper or fade on each strand.\n• New speed lines use solid ink and flat ends. Existing projects keep their original appearance until edited.\n",
+  "pub_date": "2026-12-17T11:34:18.776Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZVFZSG0rcEVVbmZvTU5oZUNYNHJwS2pLMVdVVUV0QlExcFhOanJzME9FT1VvdDg5ekN0QWt5S1Zucm84bldabHRjaml4MlZHMlhUMC9oc0x0RDJLYVdFY1JhdXU4NEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTA1MzE0CWZpbGU6T3JiaXRGWF8wLjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjAKTzhCR3lWMDhVM1lXRVo5Z0JJVUptMkNob053VU81S2lrTWczdVg3WlBpSXI2K2xVL2ZOa0dyRW1ENVBJVVdBdk42RGhNcXd2T1Z1UjliSnF6RFlUQ3c9PQo=",
-      "url": "https://raw.githubusercontent.com/jawderbxl/OrbitFX-releases/main/windows/v0.5.0/OrbitFX_0.5.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZVFZSG0rcEVVbllHS090bnlmcFhVUWxxalJVeDRlZ3NodzhYK3hDSC9QSzlGMTNaRVRmWG9IZlRFWnNqWUZ4WW90S25LbzdwUG5QYUd6cm1zMW5ReWhaeEhlRUNtUFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTA3MTY0CWZpbGU6T3JiaXRGWF8wLjUuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjEKUmJlRWdPbU85MFdlbWNnT2YrV2hVSlFjRW5XeVhkT1IxZU5vdy8rQmpVVHpKUWlsRXlKdzhrOFNiWmhMN1BHRkYrSFpBaDJlUWQ3UTh5dzJGSTUxRFE9PQo=",
+      "url": "https://raw.githubusercontent.com/jawderbxl/OrbitFX-releases/main/windows/v0.5.1/OrbitFX_0.5.1_x64-setup.exe"
     }
   }
 }
